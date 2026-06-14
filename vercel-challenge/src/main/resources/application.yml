@@ -1,0 +1,16 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: settlement-reconciliation
+  jackson:
+    time-zone: UTC
+    serialization:
+      write-dates-as-timestamps: false
+
+reconciliation:
+  exchange-rate:
+    provider: mock
+    api-url: ${FX_API_URL:}
+    api-key: ${FX_API_KEY:}

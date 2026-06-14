@@ -1,0 +1,1286 @@
+{
+  "acquirer": "ACQUIRER_Y",
+  "reportDate": "2024-01-16T00:00:00Z",
+  "entries": [
+    {
+      "transactionId": "txn_0161",
+      "settledAmount": 493.12,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-10T00:00:00Z",
+      "feesDeducted": 12.64,
+      "originalTransactionDate": "2024-01-08T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0162",
+      "settledAmount": 946.75,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-15T00:00:00Z",
+      "feesDeducted": 29.28,
+      "originalTransactionDate": "2024-01-13T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0163",
+      "settledAmount": 816.47,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-15T00:00:00Z",
+      "feesDeducted": 21.8,
+      "originalTransactionDate": "2024-01-13T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0164",
+      "settledAmount": 197.46,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-06T00:00:00Z",
+      "feesDeducted": 5.69,
+      "originalTransactionDate": "2024-01-04T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0165",
+      "settledAmount": 1330.28,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-04T00:00:00Z",
+      "feesDeducted": 34.11,
+      "originalTransactionDate": "2024-01-02T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0166",
+      "settledAmount": 709.62,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-09T00:00:00Z",
+      "feesDeducted": 21.95,
+      "originalTransactionDate": "2024-01-07T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0167",
+      "settledAmount": 836.15,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-09T00:00:00Z",
+      "feesDeducted": 22.32,
+      "originalTransactionDate": "2024-01-07T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0168",
+      "settledAmount": 1734.31,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-10T00:00:00Z",
+      "feesDeducted": 49.96,
+      "originalTransactionDate": "2024-01-08T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0169",
+      "settledAmount": 116.41,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-14T00:00:00Z",
+      "feesDeducted": 2.98,
+      "originalTransactionDate": "2024-01-12T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0170",
+      "settledAmount": 1311.62,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-13T00:00:00Z",
+      "feesDeducted": 40.57,
+      "originalTransactionDate": "2024-01-11T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0171",
+      "settledAmount": 205.09,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-13T00:00:00Z",
+      "feesDeducted": 5.47,
+      "originalTransactionDate": "2024-01-11T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0172",
+      "settledAmount": 806.12,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-03T00:00:00Z",
+      "feesDeducted": 23.22,
+      "originalTransactionDate": "2024-01-01T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0173",
+      "settledAmount": 691.93,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-14T00:00:00Z",
+      "feesDeducted": 17.74,
+      "originalTransactionDate": "2024-01-12T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0174",
+      "settledAmount": 1717.32,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-15T00:00:00Z",
+      "feesDeducted": 53.11,
+      "originalTransactionDate": "2024-01-13T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0175",
+      "settledAmount": 500.52,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-04T00:00:00Z",
+      "feesDeducted": 13.36,
+      "originalTransactionDate": "2024-01-02T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0176",
+      "settledAmount": 388.11,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-06T00:00:00Z",
+      "feesDeducted": 11.18,
+      "originalTransactionDate": "2024-01-04T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0177",
+      "settledAmount": 908.14,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-11T00:00:00Z",
+      "feesDeducted": 23.29,
+      "originalTransactionDate": "2024-01-09T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0178",
+      "settledAmount": 853.67,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-05T00:00:00Z",
+      "feesDeducted": 26.4,
+      "originalTransactionDate": "2024-01-03T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0179",
+      "settledAmount": 566.16,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-05T00:00:00Z",
+      "feesDeducted": 15.11,
+      "originalTransactionDate": "2024-01-03T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0180",
+      "settledAmount": 477.44,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-10T00:00:00Z",
+      "feesDeducted": 14.63,
+      "originalTransactionDate": "2024-01-08T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0181",
+      "settledAmount": 1745.79,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-16T00:00:00Z",
+      "feesDeducted": 47.62,
+      "originalTransactionDate": "2024-01-14T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0182",
+      "settledAmount": 841.23,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-04T00:00:00Z",
+      "feesDeducted": 27.68,
+      "originalTransactionDate": "2024-01-02T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0183",
+      "settledAmount": 1624.52,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-15T00:00:00Z",
+      "feesDeducted": 46.13,
+      "originalTransactionDate": "2024-01-13T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0184",
+      "settledAmount": 1029.78,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-16T00:00:00Z",
+      "feesDeducted": 31.56,
+      "originalTransactionDate": "2024-01-14T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0185",
+      "settledAmount": 102.85,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-04T00:00:00Z",
+      "feesDeducted": 2.81,
+      "originalTransactionDate": "2024-01-02T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0186",
+      "settledAmount": 1026.15,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-13T00:00:00Z",
+      "feesDeducted": 33.76,
+      "originalTransactionDate": "2024-01-11T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0187",
+      "settledAmount": 36.72,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-16T00:00:00Z",
+      "feesDeducted": 1.04,
+      "originalTransactionDate": "2024-01-14T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0188",
+      "settledAmount": 1864.94,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-04T00:00:00Z",
+      "feesDeducted": 53.72,
+      "originalTransactionDate": "2024-01-02T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0189",
+      "settledAmount": 1704.62,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-15T00:00:00Z",
+      "feesDeducted": 43.71,
+      "originalTransactionDate": "2024-01-13T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0190",
+      "settledAmount": 330.3,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-06T00:00:00Z",
+      "feesDeducted": 18.85,
+      "originalTransactionDate": "2024-01-04T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0191",
+      "settledAmount": 965.43,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-09T00:00:00Z",
+      "feesDeducted": 47.39,
+      "originalTransactionDate": "2024-01-07T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0192",
+      "settledAmount": 425.73,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-10T00:00:00Z",
+      "feesDeducted": 22.59,
+      "originalTransactionDate": "2024-01-08T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0193",
+      "settledAmount": 795.63,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-16T00:00:00Z",
+      "feesDeducted": 37.49,
+      "originalTransactionDate": "2024-01-14T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0194",
+      "settledAmount": 329.25,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-03T00:00:00Z",
+      "feesDeducted": 18.79,
+      "originalTransactionDate": "2024-01-01T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0195",
+      "settledAmount": 6.78,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-09T00:00:00Z",
+      "feesDeducted": 0.36,
+      "originalTransactionDate": "2024-01-07T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0196",
+      "settledAmount": 267.51,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-09T00:00:00Z",
+      "feesDeducted": 15.41,
+      "originalTransactionDate": "2024-01-07T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0197",
+      "settledAmount": 1562.35,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-15T00:00:00Z",
+      "feesDeducted": 40.06,
+      "originalTransactionDate": "2024-01-13T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0198",
+      "settledAmount": 577.89,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-10T00:00:00Z",
+      "feesDeducted": 17.87,
+      "originalTransactionDate": "2024-01-08T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0199",
+      "settledAmount": 1394.88,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-09T00:00:00Z",
+      "feesDeducted": 37.24,
+      "originalTransactionDate": "2024-01-07T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0200",
+      "settledAmount": 1570.72,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-14T00:00:00Z",
+      "feesDeducted": 45.25,
+      "originalTransactionDate": "2024-01-12T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0201",
+      "settledAmount": 1335.79,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-11T00:00:00Z",
+      "feesDeducted": 34.25,
+      "originalTransactionDate": "2024-01-09T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0202",
+      "settledAmount": 977.47,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-14T00:00:00Z",
+      "feesDeducted": 30.23,
+      "originalTransactionDate": "2024-01-12T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0203",
+      "settledAmount": 388.5,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-05T00:00:00Z",
+      "feesDeducted": 10.37,
+      "originalTransactionDate": "2024-01-03T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0204",
+      "settledAmount": 445.18,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-07T00:00:00Z",
+      "feesDeducted": 12.82,
+      "originalTransactionDate": "2024-01-05T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0205",
+      "settledAmount": 1159.08,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-03T00:00:00Z",
+      "feesDeducted": 29.72,
+      "originalTransactionDate": "2024-01-01T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0206",
+      "settledAmount": 1087.73,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-14T00:00:00Z",
+      "feesDeducted": 33.64,
+      "originalTransactionDate": "2024-01-12T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0207",
+      "settledAmount": 1502.29,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-03T00:00:00Z",
+      "feesDeducted": 40.1,
+      "originalTransactionDate": "2024-01-01T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0208",
+      "settledAmount": 122.46,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-08T00:00:00Z",
+      "feesDeducted": 3.53,
+      "originalTransactionDate": "2024-01-06T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0209",
+      "settledAmount": 1177.86,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-03T00:00:00Z",
+      "feesDeducted": 30.2,
+      "originalTransactionDate": "2024-01-01T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0210",
+      "settledAmount": 1010.82,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-10T00:00:00Z",
+      "feesDeducted": 31.26,
+      "originalTransactionDate": "2024-01-08T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0211",
+      "settledAmount": 1071.21,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-16T00:00:00Z",
+      "feesDeducted": 28.59,
+      "originalTransactionDate": "2024-01-14T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0212",
+      "settledAmount": 121.47,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-05T00:00:00Z",
+      "feesDeducted": 3.5,
+      "originalTransactionDate": "2024-01-03T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0213",
+      "settledAmount": 170.27,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-11T00:00:00Z",
+      "feesDeducted": 4.37,
+      "originalTransactionDate": "2024-01-09T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0214",
+      "settledAmount": 375.0,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-16T00:00:00Z",
+      "feesDeducted": 11.6,
+      "originalTransactionDate": "2024-01-14T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0215",
+      "settledAmount": 1187.9,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-04T00:00:00Z",
+      "feesDeducted": 31.71,
+      "originalTransactionDate": "2024-01-02T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0216",
+      "settledAmount": 1361.39,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-04T00:00:00Z",
+      "feesDeducted": 39.22,
+      "originalTransactionDate": "2024-01-02T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0217",
+      "settledAmount": 479.94,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-16T00:00:00Z",
+      "feesDeducted": 12.31,
+      "originalTransactionDate": "2024-01-14T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0218",
+      "settledAmount": 246.71,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-09T00:00:00Z",
+      "feesDeducted": 7.63,
+      "originalTransactionDate": "2024-01-07T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0219",
+      "settledAmount": 498.31,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-12T00:00:00Z",
+      "feesDeducted": 13.3,
+      "originalTransactionDate": "2024-01-10T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0220",
+      "settledAmount": 1185.75,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-12T00:00:00Z",
+      "feesDeducted": 34.16,
+      "originalTransactionDate": "2024-01-10T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0221",
+      "settledAmount": 1248.18,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-03T00:00:00Z",
+      "feesDeducted": 32.0,
+      "originalTransactionDate": "2024-01-01T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0222",
+      "settledAmount": 847.17,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-04T00:00:00Z",
+      "feesDeducted": 26.2,
+      "originalTransactionDate": "2024-01-02T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0223",
+      "settledAmount": 1169.32,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-13T00:00:00Z",
+      "feesDeducted": 31.21,
+      "originalTransactionDate": "2024-01-11T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0224",
+      "settledAmount": 1045.89,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-12T00:00:00Z",
+      "feesDeducted": 30.13,
+      "originalTransactionDate": "2024-01-10T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0225",
+      "settledAmount": 1865.88,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-08T00:00:00Z",
+      "feesDeducted": 47.84,
+      "originalTransactionDate": "2024-01-06T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0226",
+      "settledAmount": 416.86,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-07T00:00:00Z",
+      "feesDeducted": 12.89,
+      "originalTransactionDate": "2024-01-05T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0227",
+      "settledAmount": 1436.57,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-13T00:00:00Z",
+      "feesDeducted": 38.35,
+      "originalTransactionDate": "2024-01-11T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0228",
+      "settledAmount": 481.42,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-08T00:00:00Z",
+      "feesDeducted": 13.87,
+      "originalTransactionDate": "2024-01-06T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0229",
+      "settledAmount": 801.39,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-07T00:00:00Z",
+      "feesDeducted": 20.55,
+      "originalTransactionDate": "2024-01-05T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0230",
+      "settledAmount": 1332.51,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-05T00:00:00Z",
+      "feesDeducted": 41.21,
+      "originalTransactionDate": "2024-01-03T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0231",
+      "settledAmount": 606.51,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-13T00:00:00Z",
+      "feesDeducted": 16.19,
+      "originalTransactionDate": "2024-01-11T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0232",
+      "settledAmount": 634.31,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-10T00:00:00Z",
+      "feesDeducted": 18.27,
+      "originalTransactionDate": "2024-01-08T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0233",
+      "settledAmount": 1860.9,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-15T00:00:00Z",
+      "feesDeducted": 47.72,
+      "originalTransactionDate": "2024-01-13T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0234",
+      "settledAmount": 28.3,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-04T00:00:00Z",
+      "feesDeducted": 0.88,
+      "originalTransactionDate": "2024-01-02T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0235",
+      "settledAmount": 1251.4,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-10T00:00:00Z",
+      "feesDeducted": 33.4,
+      "originalTransactionDate": "2024-01-08T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0236",
+      "settledAmount": 207.24,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-12T00:00:00Z",
+      "feesDeducted": 5.97,
+      "originalTransactionDate": "2024-01-10T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0237",
+      "settledAmount": 1087.51,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-04T00:00:00Z",
+      "feesDeducted": 27.89,
+      "originalTransactionDate": "2024-01-02T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0238",
+      "settledAmount": 1012.16,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-06T00:00:00Z",
+      "feesDeducted": 31.3,
+      "originalTransactionDate": "2024-01-04T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0239",
+      "settledAmount": 271.22,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-07T00:00:00Z",
+      "feesDeducted": 7.24,
+      "originalTransactionDate": "2024-01-05T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0240",
+      "settledAmount": 1753.61,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-08T00:00:00Z",
+      "feesDeducted": 50.52,
+      "originalTransactionDate": "2024-01-06T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0241",
+      "settledAmount": 1747.34,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-04T00:00:00Z",
+      "feesDeducted": 44.8,
+      "originalTransactionDate": "2024-01-02T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0242",
+      "settledAmount": 743.55,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-06T00:00:00Z",
+      "feesDeducted": 23.0,
+      "originalTransactionDate": "2024-01-04T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0243",
+      "settledAmount": 324.85,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-07T00:00:00Z",
+      "feesDeducted": 8.67,
+      "originalTransactionDate": "2024-01-05T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0244",
+      "settledAmount": 1657.69,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-10T00:00:00Z",
+      "feesDeducted": 47.75,
+      "originalTransactionDate": "2024-01-08T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0245",
+      "settledAmount": 1421.68,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-11T00:00:00Z",
+      "feesDeducted": 36.45,
+      "originalTransactionDate": "2024-01-09T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0246",
+      "settledAmount": 1232.2,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-07T00:00:00Z",
+      "feesDeducted": 38.11,
+      "originalTransactionDate": "2024-01-05T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0247",
+      "settledAmount": 1306.55,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-15T00:00:00Z",
+      "feesDeducted": 34.88,
+      "originalTransactionDate": "2024-01-13T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0248",
+      "settledAmount": 25.3,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-11T00:00:00Z",
+      "feesDeducted": 0.73,
+      "originalTransactionDate": "2024-01-09T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0249",
+      "settledAmount": 1637.5,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-13T00:00:00Z",
+      "feesDeducted": 41.99,
+      "originalTransactionDate": "2024-01-11T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0250",
+      "settledAmount": 608.45,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-11T00:00:00Z",
+      "feesDeducted": 18.82,
+      "originalTransactionDate": "2024-01-09T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0251",
+      "settledAmount": 216.07,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-13T00:00:00Z",
+      "feesDeducted": 5.77,
+      "originalTransactionDate": "2024-01-11T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0252",
+      "settledAmount": 540.47,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-05T00:00:00Z",
+      "feesDeducted": 15.57,
+      "originalTransactionDate": "2024-01-03T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0253",
+      "settledAmount": 1768.57,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-04T00:00:00Z",
+      "feesDeducted": 45.35,
+      "originalTransactionDate": "2024-01-02T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0254",
+      "settledAmount": 1493.18,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-04T00:00:00Z",
+      "feesDeducted": 46.18,
+      "originalTransactionDate": "2024-01-02T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0255",
+      "settledAmount": 320.65,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-11T00:00:00Z",
+      "feesDeducted": 8.56,
+      "originalTransactionDate": "2024-01-09T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0256",
+      "settledAmount": 572.9,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-07T00:00:00Z",
+      "feesDeducted": 16.5,
+      "originalTransactionDate": "2024-01-05T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0257",
+      "settledAmount": 433.75,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-12T00:00:00Z",
+      "feesDeducted": 11.12,
+      "originalTransactionDate": "2024-01-10T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0258",
+      "settledAmount": 687.39,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-14T00:00:00Z",
+      "feesDeducted": 21.26,
+      "originalTransactionDate": "2024-01-12T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0259",
+      "settledAmount": 1386.5,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-06T00:00:00Z",
+      "feesDeducted": 37.01,
+      "originalTransactionDate": "2024-01-04T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0260",
+      "settledAmount": 1712.14,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-13T00:00:00Z",
+      "feesDeducted": 49.32,
+      "originalTransactionDate": "2024-01-11T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0261",
+      "settledAmount": 1020.45,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-07T00:00:00Z",
+      "feesDeducted": 26.17,
+      "originalTransactionDate": "2024-01-05T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0262",
+      "settledAmount": 504.86,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-10T00:00:00Z",
+      "feesDeducted": 15.61,
+      "originalTransactionDate": "2024-01-08T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0263",
+      "settledAmount": 110.76,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-16T00:00:00Z",
+      "feesDeducted": 2.96,
+      "originalTransactionDate": "2024-01-14T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0264",
+      "settledAmount": 1280.22,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-04T00:00:00Z",
+      "feesDeducted": 36.88,
+      "originalTransactionDate": "2024-01-02T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0265",
+      "settledAmount": 1660.8,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-09T00:00:00Z",
+      "feesDeducted": 42.58,
+      "originalTransactionDate": "2024-01-07T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0266",
+      "settledAmount": 97.7,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-07T00:00:00Z",
+      "feesDeducted": 3.02,
+      "originalTransactionDate": "2024-01-05T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0267",
+      "settledAmount": 675.59,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-03T00:00:00Z",
+      "feesDeducted": 18.03,
+      "originalTransactionDate": "2024-01-01T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0268",
+      "settledAmount": 267.04,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-15T00:00:00Z",
+      "feesDeducted": 7.69,
+      "originalTransactionDate": "2024-01-13T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0269",
+      "settledAmount": 531.96,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-13T00:00:00Z",
+      "feesDeducted": 13.64,
+      "originalTransactionDate": "2024-01-11T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0270",
+      "settledAmount": 1495.71,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-05T00:00:00Z",
+      "feesDeducted": 46.26,
+      "originalTransactionDate": "2024-01-03T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0271",
+      "settledAmount": 1111.81,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-10T00:00:00Z",
+      "feesDeducted": 29.68,
+      "originalTransactionDate": "2024-01-08T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0272",
+      "settledAmount": 861.27,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-14T00:00:00Z",
+      "feesDeducted": 24.81,
+      "originalTransactionDate": "2024-01-12T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0273",
+      "settledAmount": 28.38,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-11T00:00:00Z",
+      "feesDeducted": 0.73,
+      "originalTransactionDate": "2024-01-09T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0274",
+      "settledAmount": 158.58,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-04T00:00:00Z",
+      "feesDeducted": 4.9,
+      "originalTransactionDate": "2024-01-02T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0275",
+      "settledAmount": 1827.2,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-14T00:00:00Z",
+      "feesDeducted": 48.78,
+      "originalTransactionDate": "2024-01-12T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0276",
+      "settledAmount": 1105.47,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-05T00:00:00Z",
+      "feesDeducted": 31.84,
+      "originalTransactionDate": "2024-01-03T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0277",
+      "settledAmount": 1665.93,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-03T00:00:00Z",
+      "feesDeducted": 42.72,
+      "originalTransactionDate": "2024-01-01T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0278",
+      "settledAmount": 1156.14,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-08T00:00:00Z",
+      "feesDeducted": 35.76,
+      "originalTransactionDate": "2024-01-06T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0279",
+      "settledAmount": 305.99,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-11T00:00:00Z",
+      "feesDeducted": 8.17,
+      "originalTransactionDate": "2024-01-09T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0280",
+      "settledAmount": 262.19,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-09T00:00:00Z",
+      "feesDeducted": 7.55,
+      "originalTransactionDate": "2024-01-07T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0281",
+      "settledAmount": 626.04,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-03T00:00:00Z",
+      "feesDeducted": 16.05,
+      "originalTransactionDate": "2024-01-01T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0282",
+      "settledAmount": 1785.7,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-08T00:00:00Z",
+      "feesDeducted": 55.23,
+      "originalTransactionDate": "2024-01-06T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0283",
+      "settledAmount": 1716.24,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-15T00:00:00Z",
+      "feesDeducted": 45.81,
+      "originalTransactionDate": "2024-01-13T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0284",
+      "settledAmount": 1803.59,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-03T00:00:00Z",
+      "feesDeducted": 51.96,
+      "originalTransactionDate": "2024-01-01T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0285",
+      "settledAmount": 426.71,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-08T00:00:00Z",
+      "feesDeducted": 10.94,
+      "originalTransactionDate": "2024-01-06T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0286",
+      "settledAmount": 509.56,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-13T00:00:00Z",
+      "feesDeducted": 15.76,
+      "originalTransactionDate": "2024-01-11T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0287",
+      "settledAmount": 214.12,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-13T00:00:00Z",
+      "feesDeducted": 5.72,
+      "originalTransactionDate": "2024-01-11T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0288",
+      "settledAmount": 1553.5,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-08T00:00:00Z",
+      "feesDeducted": 44.75,
+      "originalTransactionDate": "2024-01-06T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0289",
+      "settledAmount": 1779.47,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-11T00:00:00Z",
+      "feesDeducted": 45.63,
+      "originalTransactionDate": "2024-01-09T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0290",
+      "settledAmount": 821.51,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-16T00:00:00Z",
+      "feesDeducted": 25.41,
+      "originalTransactionDate": "2024-01-14T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0291",
+      "settledAmount": 1496.87,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-12T00:00:00Z",
+      "feesDeducted": 39.96,
+      "originalTransactionDate": "2024-01-10T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0292",
+      "settledAmount": 1864.53,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-05T00:00:00Z",
+      "feesDeducted": 53.71,
+      "originalTransactionDate": "2024-01-03T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0293",
+      "settledAmount": 1737.2,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-06T00:00:00Z",
+      "feesDeducted": 44.54,
+      "originalTransactionDate": "2024-01-04T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0294",
+      "settledAmount": 1613.18,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-05T00:00:00Z",
+      "feesDeducted": 49.89,
+      "originalTransactionDate": "2024-01-03T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0295",
+      "settledAmount": 360.29,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-15T00:00:00Z",
+      "feesDeducted": 9.62,
+      "originalTransactionDate": "2024-01-13T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0296",
+      "settledAmount": 58.16,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-09T00:00:00Z",
+      "feesDeducted": 1.68,
+      "originalTransactionDate": "2024-01-07T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0297",
+      "settledAmount": 1468.12,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-05T00:00:00Z",
+      "feesDeducted": 37.64,
+      "originalTransactionDate": "2024-01-03T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0298",
+      "settledAmount": 1551.17,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-08T00:00:00Z",
+      "feesDeducted": 47.97,
+      "originalTransactionDate": "2024-01-06T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0299",
+      "settledAmount": 1623.18,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-09T00:00:00Z",
+      "feesDeducted": 43.33,
+      "originalTransactionDate": "2024-01-07T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0300",
+      "settledAmount": 1742.2,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-13T00:00:00Z",
+      "feesDeducted": 50.19,
+      "originalTransactionDate": "2024-01-11T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0301",
+      "settledAmount": 1620.0,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-14T00:00:00Z",
+      "feesDeducted": 41.54,
+      "originalTransactionDate": "2024-01-12T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0302",
+      "settledAmount": 539.71,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-06T00:00:00Z",
+      "feesDeducted": 16.69,
+      "originalTransactionDate": "2024-01-04T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0303",
+      "settledAmount": 1567.09,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-05T00:00:00Z",
+      "feesDeducted": 41.83,
+      "originalTransactionDate": "2024-01-03T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0304",
+      "settledAmount": 224.91,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-14T00:00:00Z",
+      "feesDeducted": 6.48,
+      "originalTransactionDate": "2024-01-12T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0305",
+      "settledAmount": 1766.48,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-09T00:00:00Z",
+      "feesDeducted": 45.29,
+      "originalTransactionDate": "2024-01-07T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0306",
+      "settledAmount": 1698.72,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-03T00:00:00Z",
+      "feesDeducted": 52.54,
+      "originalTransactionDate": "2024-01-01T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0307",
+      "settledAmount": 453.89,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-10T00:00:00Z",
+      "feesDeducted": 12.12,
+      "originalTransactionDate": "2024-01-08T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0308",
+      "settledAmount": 1636.09,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-06T00:00:00Z",
+      "feesDeducted": 47.13,
+      "originalTransactionDate": "2024-01-04T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0309",
+      "settledAmount": 711.1,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-10T00:00:00Z",
+      "feesDeducted": 18.23,
+      "originalTransactionDate": "2024-01-08T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0310",
+      "settledAmount": 1646.0,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-07T00:00:00Z",
+      "feesDeducted": 50.91,
+      "originalTransactionDate": "2024-01-05T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0311",
+      "settledAmount": 1731.59,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-15T00:00:00Z",
+      "feesDeducted": 46.22,
+      "originalTransactionDate": "2024-01-13T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0312",
+      "settledAmount": 455.73,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-06T00:00:00Z",
+      "feesDeducted": 13.13,
+      "originalTransactionDate": "2024-01-04T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0313",
+      "settledAmount": 1318.98,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-03T00:00:00Z",
+      "feesDeducted": 33.82,
+      "originalTransactionDate": "2024-01-01T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0314",
+      "settledAmount": 801.8,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-06T00:00:00Z",
+      "feesDeducted": 24.8,
+      "originalTransactionDate": "2024-01-04T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0315",
+      "settledAmount": 561.9,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-08T00:00:00Z",
+      "feesDeducted": 15.0,
+      "originalTransactionDate": "2024-01-06T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0316",
+      "settledAmount": 146.45,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-16T00:00:00Z",
+      "feesDeducted": 4.22,
+      "originalTransactionDate": "2024-01-14T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0317",
+      "settledAmount": 561.37,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-15T00:00:00Z",
+      "feesDeducted": 14.39,
+      "originalTransactionDate": "2024-01-13T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0318",
+      "settledAmount": 1276.33,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-08T00:00:00Z",
+      "feesDeducted": 39.47,
+      "originalTransactionDate": "2024-01-06T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0319",
+      "settledAmount": 808.73,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-11T00:00:00Z",
+      "feesDeducted": 21.59,
+      "originalTransactionDate": "2024-01-09T00:00:00Z"
+    },
+    {
+      "transactionId": "txn_0320",
+      "settledAmount": 1693.61,
+      "settlementCurrency": "USD",
+      "settlementDate": "2024-01-13T00:00:00Z",
+      "feesDeducted": 48.79,
+      "originalTransactionDate": "2024-01-11T00:00:00Z"
+    }
+  ]
+}
